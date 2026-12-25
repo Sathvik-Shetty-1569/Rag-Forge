@@ -1,0 +1,16 @@
+[
+  {"question": "Which fact verification task was RAG tested on?", "evidence": ["FEVER"]},
+  {"question": "What metric was used to score Jeopardy question generation?", "evidence": ["Q-BLEU-1"]},
+  {"question": "What are the names of the two RAG model formulations?", "evidence": ["RAG-Sequence", "RAG-Token"]},
+  {"question": "Which sequence-to-sequence model is the generator in RAG?", "evidence": ["BART"]},
+  {"question": "Which library does DPR use for fast similarity search over dense vectors?", "evidence": ["FAISS"]},
+  {"question": "What size are the passages Wikipedia is split into for dense passage retrieval?", "evidence": ["100 words"]},
+  {"question": "Which classic sparse ranking function is DPR compared against?", "evidence": ["BM25"]},
+  {"question": "Which instruction-following model does HyDE use to write hypothetical documents?", "evidence": ["InstructGPT"]},
+  {"question": "Which unsupervised contrastive encoder does HyDE use to embed documents?", "evidence": ["Contriever"]},
+  {"question": "Where in a long input do language models use information worst?", "evidence": ["middle"]},
+  {"question": "What shape is the performance curve as the position of the relevant document changes?", "evidence": ["U-shaped"]},
+  {"question": "What special tokens does Self-RAG generate to critique its own output?", "evidence": ["reflection tokens"]},
+  {"question": "Which Self-RAG token decides whether to fetch documents?", "evidence": ["Retrieve"]},
+  {"question": "What does the ISSUP critique token judge?", "evidence": ["ISSUP", "support"]}
+]
