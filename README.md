@@ -128,6 +128,8 @@ curl -X POST http://127.0.0.1:8000/query \
 
 14 questions across all 5 papers. A question counts as a hit if the retrieved context contains the expected evidence terms. Runs locally with no API key: `python src/evaluate.py`
 
+![Retrieval results across five setups: parent-document retrieval finds evidence for all 14 questions, the dense-only baseline for 9](assets/retrieval_results.png)
+
 | Setup | Hits (of 14) | Avg context (chars) |
 |---|---|---|
 | Dense only (baseline) | 9 | 742 |
